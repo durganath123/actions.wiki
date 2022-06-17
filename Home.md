@@ -1,2 +1,6 @@
 Welcome to the actions wiki!
-# This is the demo page
+# Thanks for watching my page
+### Actions wiki page will give full detailed introduction to the repository
+
+***
+Thank you
